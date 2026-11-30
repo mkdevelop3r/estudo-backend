@@ -5,12 +5,19 @@
 ## Agora
 
 - **Fase:** 0 — Consolidar JavaScript
-- **Semana:** 2 — `reduce()`
+- **Semana:** 3 — objetos e arrays de objetos
 - **Exercícios da semana:**
-  - Exercício 01 — Total do carrinho ✅ (25/11/2026)
-  - Exercício 02 — Conta da lanchonete (preço × quantidade) ✅ (25/11/2026)
-  - Exercício 03 — Resumo do estoque (acumulador como objeto) ✅ (26/11/2026)
-- **Exercício atual:** ajustes pendentes do Exercício 02 (nome `totalDaConta` + explicar o acumulador) e post do `reduce()`
+  - Exercício 01 — Ficha do cliente (ler, alterar, adicionar, colchetes) ✅ (30/11/2026)
+  - Exercício 02 — Relatório de pedidos (filter + map + reduce em array de objetos)
+- **Exercício atual:** Exercício 02 — Relatório de pedidos
+
+### Semana 2 — `reduce()`
+
+- Exercício 01 — Total do carrinho ✅ (25/11/2026)
+- Exercício 02 — Conta da lanchonete (preço × quantidade) ✅ (25/11/2026)
+- Exercício 03 — Resumo do estoque (acumulador como objeto) ✅ (26/11/2026)
+- Pendente: renomear `total_DaConta` → `totalDaConta` e `acumalador` → `acumulador` no Exercício 02
+- Post do `reduce()`: falta escrever
 
 ### Semana 1 — `map()`
 
