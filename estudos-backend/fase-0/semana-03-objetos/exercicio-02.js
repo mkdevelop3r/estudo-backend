@@ -41,26 +41,26 @@ const pedidos = [
   { id: 4, cliente: "Diego", valor: 45, status: "pendente" },
   { id: 5, cliente: "Elisa", valor: 25, status: "entregue" },
 ];
-const state = "entregue";
+
 // Sua solução:
 
 const entregues = pedidos.filter(function(P_entregues) {
   return P_entregues.status === "entregue"
 });
 
-const nomesDosClientes = pedidos.map(function(clientes){
+const nomesDosClientes = entregues.map(function(clientes){
  return clientes.cliente
 });
 
-const faturamento = pedidos.reduce(function(acumulador,pedido_cliente){
-  return pedido_cliente.valor + pedido_cliente.valor + acumulador
+const faturamento = entregues.reduce(function(acumulador,pedido_cliente){
+  return pedido_cliente.valor + acumulador
 },0);
 
-
+const totalpedidos = entregues.length
 
 //----------------------------------------//
 
 console.log(entregues)
 console.log(nomesDosClientes)
 console.log(faturamento)
-console.log(`${entregues} pedidos entregues,faturamento de ${faturamento}`)
+console.log(`${totalpedidos} pedidos entregues, faturamento de R$ ${faturamento}`)

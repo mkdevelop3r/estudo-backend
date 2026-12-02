@@ -8,8 +8,8 @@
 - **Semana:** 3 — objetos e arrays de objetos
 - **Exercícios da semana:**
   - Exercício 01 — Ficha do cliente (ler, alterar, adicionar, colchetes) ✅ (30/11/2026)
-  - Exercício 02 — Relatório de pedidos (filter + map + reduce em array de objetos)
-- **Exercício atual:** Exercício 02 — Relatório de pedidos
+  - Exercício 02 — Relatório de pedidos (filter + map + reduce em array de objetos) ✅ (02/12/2026)
+- **Exercício atual:** a definir (Exercício 03 de objetos)
 
 ### Semana 2 — `reduce()`
 
