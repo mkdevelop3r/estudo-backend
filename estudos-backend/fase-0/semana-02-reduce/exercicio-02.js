@@ -31,8 +31,8 @@ const pedido = [
 
 // Sua solução:
 
-const total_DaConta = pedido.reduce(function(acumalador,pedido_cliente){
-  return pedido_cliente.preco * pedido_cliente.quantidade + acumalador
+const totalDaConta = pedido.reduce(function(acumulador,pedido_cliente){
+  return pedido_cliente.preco * pedido_cliente.quantidade + acumulador
 },0)
 
-console.log(total_DaConta)
+console.log(totalDaConta)
